@@ -1,0 +1,10 @@
+Test accuracy: 78.14%
+Test loss: 0.4764
+              precision    recall  f1-score   support
+
+        REAL       0.78      0.78      0.78      5000
+        FAKE       0.78      0.79      0.78      5000
+
+    accuracy                           0.78     10000
+   macro avg       0.78      0.78      0.78     10000
+weighted avg       0.78      0.78      0.78     10000

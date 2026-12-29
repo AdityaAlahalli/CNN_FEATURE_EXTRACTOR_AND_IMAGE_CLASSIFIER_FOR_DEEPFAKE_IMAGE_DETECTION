@@ -1,0 +1,32 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large datasets
+dataset/
+datasets/
+real_vs_fake/
+.cache/
+
+# Trained models
+models/
+*.keras
+*.h5
+*.joblib
+
+# Sensitive information
+.env
+.env.*
+kaggle.json
+
+# IDE settings
+.vscode/
+
+# Personal test images
+test_images/
