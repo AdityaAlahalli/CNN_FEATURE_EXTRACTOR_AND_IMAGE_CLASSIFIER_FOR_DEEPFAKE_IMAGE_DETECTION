@@ -91,7 +91,7 @@ The model exhibits some overfitting and is primarily trained on GAN-generated fa
 - Detection of diffusion-generated images
 - Web-based deepfake detection interface
 
-## Academic Project
+## Academic Activity
 
 Department of Computer Science and Engineering
 
